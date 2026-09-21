@@ -1,0 +1,53 @@
+================================================================================
+INCIDENT KNOWLEDGE RECORD: INC-000075
+AI-Powered IT Incident Detection & Autonomous Resolution System
+================================================================================
+
+1. INCIDENT METADATA
+--------------------------------------------------------------------------------
+Knowledge ID            : INC-000075
+Source Candidate ID     : INC-0075
+Detection Timestamp     : 2008-11-09 21:39:08
+Target Block ID         : blk_-5341992729755584578
+Affected Component      : dfs.DataNode$DataXceiver
+Target IP Address       : 10.251.39.192
+Primary Event Template  : E8
+
+2. CLASSIFICATION & ANOMALY SIGNALS (DERIVED)
+--------------------------------------------------------------------------------
+Predicted Incident Type : Replication_Transfer_Failure
+Classification Score    : 0.9423 (High Confidence)
+Anomaly Severity Score  : 0.0559
+Inter-Arrival Latency   : 1.00 seconds
+Trailing 5m Warnings    : 0
+
+3. OBSERVED SYMPTOMS (OBSERVED FACTS)
+--------------------------------------------------------------------------------
+• Elevated Anomaly Score (0.0559 > 0.0128 threshold)
+• Statistical behavioral drift on component dfs.DataNode$DataXceiver
+Raw Log Message Sample  : 10.251.39.192:50010 Served block blk_-5341992729755584578 to /10.251.39.192
+
+4. ROOT CAUSE ANALYSIS (INFERRED REASONING)
+--------------------------------------------------------------------------------
+Candidate Root Cause    : RC-01: Network_Socket_Timeout_or_Peer_Reset
+RCA Evidence Score      : 0.2500
+RCA Confidence Level    : Low (Plausible_Candidate)
+
+Supporting Evidence:
+  + Originates from DataXceiver daemon handling peer socket (10.251.39.192)
+
+Contradicting Evidence:
+  - nan
+
+5. RESOLUTION & PLAYBOOK KNOWLEDGE
+--------------------------------------------------------------------------------
+Resolution Status       : Unavailable (No verified runbook in LogHub HDFS benchmark)
+Recommended Action      : Manual SRE inspection recommended based on root cause hypothesis.
+
+6. PROVENANCE & KNOWLEDGE STATUS
+--------------------------------------------------------------------------------
+Knowledge Status        : hybrid (observed logs + derived ML features + inferred RCA)
+Primary Source          : Phase 8 (Isolation Forest) + Phase 9 (Random Forest) + Phase 10 (RCA)
+Traceability Reference  : LineId 76 in hdfs_parsed.csv
+Document Reference      : data/knowledge_base/incidents/INC-000075.txt
+================================================================================

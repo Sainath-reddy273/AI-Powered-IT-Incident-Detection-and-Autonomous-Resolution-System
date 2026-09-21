@@ -1,0 +1,53 @@
+================================================================================
+INCIDENT KNOWLEDGE RECORD: INC-000199
+AI-Powered IT Incident Detection & Autonomous Resolution System
+================================================================================
+
+1. INCIDENT METADATA
+--------------------------------------------------------------------------------
+Knowledge ID            : INC-000199
+Source Candidate ID     : INC-0199
+Detection Timestamp     : 2008-11-10 10:33:33
+Target Block ID         : blk_4263664068073345850
+Affected Component      : dfs.DataNode$PacketResponder
+Target IP Address       : 10.251.214.67
+Primary Event Template  : E3
+
+2. CLASSIFICATION & ANOMALY SIGNALS (DERIVED)
+--------------------------------------------------------------------------------
+Predicted Incident Type : System_Resource_Degradation
+Classification Score    : 0.9634 (High Confidence)
+Anomaly Severity Score  : 0.0129
+Inter-Arrival Latency   : 2.00 seconds
+Trailing 5m Warnings    : 0
+
+3. OBSERVED SYMPTOMS (OBSERVED FACTS)
+--------------------------------------------------------------------------------
+• Elevated Anomaly Score (0.0129 > 0.0128 threshold)
+• Statistical behavioral drift on component dfs.DataNode$PacketResponder
+Raw Log Message Sample  : Received block blk_4263664068073345850 of size 67108864 from /10.251.214.67
+
+4. ROOT CAUSE ANALYSIS (INFERRED REASONING)
+--------------------------------------------------------------------------------
+Candidate Root Cause    : RC-99: Insufficient_Telemetry_or_Unknown
+RCA Evidence Score      : 0.0000
+RCA Confidence Level    : Unknown (Insufficient_Evidence)
+
+Supporting Evidence:
+  + No definitive evidence
+
+Contradicting Evidence:
+  - nan
+
+5. RESOLUTION & PLAYBOOK KNOWLEDGE
+--------------------------------------------------------------------------------
+Resolution Status       : Unavailable (No verified runbook in LogHub HDFS benchmark)
+Recommended Action      : Manual SRE inspection recommended based on root cause hypothesis.
+
+6. PROVENANCE & KNOWLEDGE STATUS
+--------------------------------------------------------------------------------
+Knowledge Status        : hybrid (observed logs + derived ML features + inferred RCA)
+Primary Source          : Phase 8 (Isolation Forest) + Phase 9 (Random Forest) + Phase 10 (RCA)
+Traceability Reference  : LineId 434 in hdfs_parsed.csv
+Document Reference      : data/knowledge_base/incidents/INC-000199.txt
+================================================================================

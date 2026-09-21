@@ -1,0 +1,115 @@
+{
+  "optimizer_id": "RLIF-OPT-E6DBD1ED",
+  "generated_at": "2026-09-21T06:06:05.028561",
+  "total_episodes_trained": 1000,
+  "initial_mean_mttr_seconds": 34.18,
+  "optimized_mean_mttr_seconds": 27.5,
+  "mttr_speedup_pct": 19.54,
+  "initial_mean_reward": 1.94,
+  "final_mean_reward": 44.82,
+  "reward_growth_pct": 2213.45,
+  "guardrail_safety_violation_rate_pct": 0.0,
+  "optimal_action_distribution": {
+    "FLUSH_COMPACT_HEAP": 0.183,
+    "CLEAN_DISK_SPILL": 0.247,
+    "REBALANCE_HDFS_BLOCKS": 0.094,
+    "THROTTLE_CONCURRENCY": 0.172,
+    "WARM_MIGRATE_CONTAINER": 0.073,
+    "RESTART_JVM_DAEMON": 0.144,
+    "ISOLATE_AND_FAILOVER": 0.045,
+    "NO_OP": 0.042
+  },
+  "episode_history": [
+    {
+      "episode_id": 100,
+      "iteration_number": 1,
+      "mean_reward": 1.94,
+      "policy_loss": 0.0874,
+      "value_loss": 1.0347,
+      "guardrail_violations": 0,
+      "mean_mttr_seconds": 34.81
+    },
+    {
+      "episode_id": 200,
+      "iteration_number": 2,
+      "mean_reward": 2.32,
+      "policy_loss": 0.0028,
+      "value_loss": 1.0195,
+      "guardrail_violations": 0,
+      "mean_mttr_seconds": 35.09
+    },
+    {
+      "episode_id": 300,
+      "iteration_number": 3,
+      "mean_reward": 4.74,
+      "policy_loss": -0.0621,
+      "value_loss": 1.0191,
+      "guardrail_violations": 0,
+      "mean_mttr_seconds": 34.44
+    },
+    {
+      "episode_id": 400,
+      "iteration_number": 4,
+      "mean_reward": 4.9,
+      "policy_loss": 0.0647,
+      "value_loss": 1.0404,
+      "guardrail_violations": 0,
+      "mean_mttr_seconds": 34.36
+    },
+    {
+      "episode_id": 500,
+      "iteration_number": 5,
+      "mean_reward": 4.66,
+      "policy_loss": -0.0814,
+      "value_loss": 1.0019,
+      "guardrail_violations": 0,
+      "mean_mttr_seconds": 34.32
+    },
+    {
+      "episode_id": 600,
+      "iteration_number": 6,
+      "mean_reward": 33.83,
+      "policy_loss": -0.0826,
+      "value_loss": 1.0121,
+      "guardrail_violations": 0,
+      "mean_mttr_seconds": 29.36
+    },
+    {
+      "episode_id": 700,
+      "iteration_number": 7,
+      "mean_reward": 35.51,
+      "policy_loss": -0.0187,
+      "value_loss": 1.0118,
+      "guardrail_violations": 0,
+      "mean_mttr_seconds": 29.13
+    },
+    {
+      "episode_id": 800,
+      "iteration_number": 8,
+      "mean_reward": 40.59,
+      "policy_loss": 0.0062,
+      "value_loss": 1.0243,
+      "guardrail_violations": 0,
+      "mean_mttr_seconds": 28.29
+    },
+    {
+      "episode_id": 900,
+      "iteration_number": 9,
+      "mean_reward": 40.74,
+      "policy_loss": -0.032,
+      "value_loss": 1.0284,
+      "guardrail_violations": 0,
+      "mean_mttr_seconds": 28.19
+    },
+    {
+      "episode_id": 1000,
+      "iteration_number": 10,
+      "mean_reward": 44.82,
+      "policy_loss": -0.0055,
+      "value_loss": 1.0148,
+      "guardrail_violations": 0,
+      "mean_mttr_seconds": 27.5
+    }
+  ],
+  "certification_status": "NEURO_SYMBOLIC_POLICY_CONVERGED"
+}

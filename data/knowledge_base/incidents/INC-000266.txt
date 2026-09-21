@@ -1,0 +1,57 @@
+================================================================================
+INCIDENT KNOWLEDGE RECORD: INC-000266
+AI-Powered IT Incident Detection & Autonomous Resolution System
+================================================================================
+
+1. INCIDENT METADATA
+--------------------------------------------------------------------------------
+Knowledge ID            : INC-000266
+Source Candidate ID     : INC-0266
+Detection Timestamp     : 2008-11-11 00:41:02
+Target Block ID         : blk_481857539063371482
+Affected Component      : dfs.DataNode$DataXceiver
+Target IP Address       : 10.251.214.175
+Primary Event Template  : E9
+
+2. CLASSIFICATION & ANOMALY SIGNALS (DERIVED)
+--------------------------------------------------------------------------------
+Predicted Incident Type : Network_Socket_Exception
+Classification Score    : 1.0000 (High Confidence)
+Anomaly Severity Score  : 0.1317
+Inter-Arrival Latency   : 801.00 seconds
+Trailing 5m Warnings    : 1
+
+3. OBSERVED SYMPTOMS (OBSERVED FACTS)
+--------------------------------------------------------------------------------
+• Elevated Anomaly Score (0.1317 > 0.0128 threshold)
+• Inter-arrival latency spike (801.00s gap)
+• Rolling warning cascade (1 warnings in trailing 5m)
+• DataXceiver communication exception (Template E9)
+Raw Log Message Sample  : 10.251.214.175:50010:Got exception while serving blk_481857539063371482 to /10.251.105.189:
+
+4. ROOT CAUSE ANALYSIS (INFERRED REASONING)
+--------------------------------------------------------------------------------
+Candidate Root Cause    : RC-01: Network_Socket_Timeout_or_Peer_Reset
+RCA Evidence Score      : 0.9000
+RCA Confidence Level    : High (Confirmed_Root_Cause)
+
+Supporting Evidence:
+  + Explicit socket/I/O exception template (E9) observed during block transfer
+  + Originates from DataXceiver daemon handling peer socket (10.251.214.175)
+  + Message text contains explicit error/timeout keywords
+
+Contradicting Evidence:
+  - nan
+
+5. RESOLUTION & PLAYBOOK KNOWLEDGE
+--------------------------------------------------------------------------------
+Resolution Status       : Unavailable (No verified runbook in LogHub HDFS benchmark)
+Recommended Action      : Manual SRE inspection recommended based on root cause hypothesis.
+
+6. PROVENANCE & KNOWLEDGE STATUS
+--------------------------------------------------------------------------------
+Knowledge Status        : hybrid (observed logs + derived ML features + inferred RCA)
+Primary Source          : Phase 8 (Isolation Forest) + Phase 9 (Random Forest) + Phase 10 (RCA)
+Traceability Reference  : LineId 1120 in hdfs_parsed.csv
+Document Reference      : data/knowledge_base/incidents/INC-000266.txt
+================================================================================

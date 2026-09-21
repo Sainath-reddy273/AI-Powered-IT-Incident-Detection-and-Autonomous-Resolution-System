@@ -1,0 +1,12 @@
+{
+    "chunk_size": 500,
+    "chunk_overlap": 100,
+    "top_k": 5,
+    "embedding_model": "lsa_dense_128",
+    "embedding_dim": 128,
+    "vector_store_type": "local_dense_vector_store",
+    "distance_metric": "cosine",
+    "knowledge_dir": "data/knowledge_base",
+    "vector_store_dir": "data/vector_store",
+    "reports_dir": "data/reports"
+}

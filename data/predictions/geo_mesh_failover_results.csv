@@ -1,0 +1,4 @@
+Region_ID,Cloud_Provider,Datacenter_Location,Active_Instances,Health_Status,Cross_Region_RTT_MS,Is_Traffic_Leader
+aws-us-east-1,AWS,US East (N. Virginia),32,HOT_STANDBY,12.4,False
+gcp-europe-west3,GCP,Europe West (Frankfurt),32,PRIMARY_ACTIVE,84.2,True
+azure-southeastasia,AZURE,Southeast Asia (Singapore),24,HOT_STANDBY,168.5,False

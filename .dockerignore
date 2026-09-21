@@ -1,0 +1,24 @@
+# Python & Virtual Environments
+.venv/
+venv/
+ENV/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Git & CI/CD
+.git/
+.gitignore
+.github/
+
+# IDE & Editor Metadata
+.idea/
+.vscode/
+.DS_Store
+
+# Temporary & Scratch Files
+*.tmp
+*.log
+.coverage
+htmlcov/

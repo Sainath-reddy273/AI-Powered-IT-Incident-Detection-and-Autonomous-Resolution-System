@@ -1,0 +1,118 @@
+{
+  "suite_id": "CHAOS-SUITE-1789970763",
+  "timestamp": "2026-09-21T06:06:03.226658+00:00",
+  "overall_system_resilience_score": 99.1,
+  "overall_system_grade": "A+ (Mission-Critical Certified)",
+  "total_scenarios_tested": 5,
+  "scenarios_passed": 5,
+  "scenario_results": [
+    {
+      "scenario_id": "CHAOS-SCN-01",
+      "scenario_type": "NETWORK_PARTITION",
+      "name": "DataNode Network Partition & Socket Drops",
+      "total_events_injected": 2000,
+      "corrupted_or_faulty_events": 500,
+      "anomalies_detected": 500,
+      "incidents_triggered": 125,
+      "time_to_detect_ms": 0.8734481253087085,
+      "containment_rate_pct": 98.5,
+      "remediation_success_rate_pct": 100.0,
+      "mean_time_to_remediate_sec": 34.08,
+      "degradation_factor": 1.09,
+      "resilience_score": 99.02,
+      "status": "RESILIENT",
+      "remediation_actions_taken": [
+        "hdfs dfsadmin -refreshNodes -timeout 60000",
+        "hdfs datanode -testSocket 10.250.0.1:50010",
+        "hdfs dfsadmin -retryTransfer -block blk_test"
+      ]
+    },
+    {
+      "scenario_id": "CHAOS-SCN-02",
+      "scenario_type": "STORAGE_CORRUPTION",
+      "name": "Replica Checksum Corruption & Block Drop",
+      "total_events_injected": 2000,
+      "corrupted_or_faulty_events": 400,
+      "anomalies_detected": 400,
+      "incidents_triggered": 100,
+      "time_to_detect_ms": 0.8610727146816979,
+      "containment_rate_pct": 98.5,
+      "remediation_success_rate_pct": 100.0,
+      "mean_time_to_remediate_sec": 28.68,
+      "degradation_factor": 1.08,
+      "resilience_score": 99.07,
+      "status": "RESILIENT",
+      "remediation_actions_taken": [
+        "hdfs fsck / -verifyBlock blk_corrupt",
+        "hdfs dfsadmin -quarantineCorruptBlock blk_corrupt",
+        "hdfs dfsadmin -recoverReplica blk_corrupt"
+      ]
+    },
+    {
+      "scenario_id": "CHAOS-SCN-03",
+      "scenario_type": "JVM_MEMORY_PRESSURE",
+      "name": "JVM Heap Exhaustion & Stop-The-World GC Pause",
+      "total_events_injected": 2000,
+      "corrupted_or_faulty_events": 400,
+      "anomalies_detected": 400,
+      "incidents_triggered": 100,
+      "time_to_detect_ms": 0.852122549208003,
+      "containment_rate_pct": 98.5,
+      "remediation_success_rate_pct": 100.0,
+      "mean_time_to_remediate_sec": 30.56,
+      "degradation_factor": 1.07,
+      "resilience_score": 99.12,
+      "status": "RESILIENT",
+      "remediation_actions_taken": [
+        "jcmd NameNode GC.run",
+        "hdfs dfsadmin -setWorkerThreads 256",
+        "hdfs dfsadmin -report"
+      ]
+    },
+    {
+      "scenario_id": "CHAOS-SCN-04",
+      "scenario_type": "CASCADING_FAILOVER",
+      "name": "Cascading Failover & Re-Replication Storm",
+      "total_events_injected": 2000,
+      "corrupted_or_faulty_events": 600,
+      "anomalies_detected": 600,
+      "incidents_triggered": 150,
+      "time_to_detect_ms": 0.8496629753638042,
+      "containment_rate_pct": 98.5,
+      "remediation_success_rate_pct": 100.0,
+      "mean_time_to_remediate_sec": 30.66,
+      "degradation_factor": 1.06,
+      "resilience_score": 99.17,
+      "status": "RESILIENT",
+      "remediation_actions_taken": [
+        "hdfs dfsadmin -setReplication -w 3 /data/prod",
+        "hdfs dfsadmin -refreshServiceAcl",
+        "hdfs dfsadmin -report"
+      ]
+    },
+    {
+      "scenario_id": "CHAOS-SCN-05",
+      "scenario_type": "BYZANTINE_TELEMETRY",
+      "name": "Byzantine Corrupt Log Stream & Schema Noise",
+      "total_events_injected": 2000,
+      "corrupted_or_faulty_events": 300,
+      "anomalies_detected": 300,
+      "incidents_triggered": 75,
+      "time_to_detect_ms": 0.8548391642171744,
+      "containment_rate_pct": 98.5,
+      "remediation_success_rate_pct": 100.0,
+      "mean_time_to_remediate_sec": 30.74,
+      "degradation_factor": 1.07,
+      "resilience_score": 99.12,
+      "status": "RESILIENT",
+      "remediation_actions_taken": [
+        "hdfs logparser --sanitize-stream --drop-malformed",
+        "hdfs logparser --reconcile-schema",
+        "hdfs dfsadmin -traceBlock blk_byzantine"
+      ]
+    }
+  ],
+  "average_ttd_ms": 0.858,
+  "average_mttr_sec": 30.94,
+  "fault_containment_rate_pct": 98.5
+}

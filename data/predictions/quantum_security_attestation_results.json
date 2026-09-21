@@ -1,0 +1,79 @@
+{
+  "suite_id": "PQC-SECURITY-SUITE-1789970764",
+  "timestamp": "2026-09-21T06:06:04.719356+00:00",
+  "active_pqc_keypairs": [
+    {
+      "key_id": "PQC-KEY-5676F22C7B44",
+      "algorithm": "CRYSTALS-Dilithium5+Kyber1024-Hybrid",
+      "public_key_fingerprint": "pqc:dilithium5:5676f22c7b446b185f414a79e7cbc0ac2c3a3bdcd3403d4f2d113e15fcb0157d09b88b6cebc0c264e85fbb5c2daedf57",
+      "key_generated_timestamp": "2026-09-21T06:06:04.718885+00:00",
+      "rotation_interval_hours": 24,
+      "is_active": true
+    }
+  ],
+  "total_tokens_issued": 5,
+  "ephemeral_tokens": [
+    {
+      "token_id": "LEASE-1789970764-91336309",
+      "operator_or_agent": "Agent-SRE-Dr-Ops",
+      "target_action": "EXECUTE_PLAYBOOK_PB-NET-01",
+      "issued_at": "2026-09-21T06:06:04.719006+00:00",
+      "expires_at": "2026-09-21T06:21:04.719006+00:00",
+      "ttl_seconds": 900,
+      "pqc_hybrid_signature": "PQC-HYBRID[Dilithium5+SHA384]:98716055ff820ee5488c5ab02e4daa2b423285c659cc521ca3a0c3e9db70bd551b6794c34622e3d0eed1e7a9b582b514",
+      "is_valid_and_unexpired": true
+    },
+    {
+      "token_id": "LEASE-1789970764-96d9ab54",
+      "operator_or_agent": "Agent-HDFS-Storage-Lead",
+      "target_action": "QUARANTINE_CORRUPT_BLOCK_PB-STR-01",
+      "issued_at": "2026-09-21T06:06:04.719121+00:00",
+      "expires_at": "2026-09-21T06:21:04.719121+00:00",
+      "ttl_seconds": 900,
+      "pqc_hybrid_signature": "PQC-HYBRID[Dilithium5+SHA384]:733bb6fedacac2e4731fed97c9656374611429733ec95cf8f6ab95584560250294c0c2c3f0dace1a2eac58c5efb377ef",
+      "is_valid_and_unexpired": true
+    },
+    {
+      "token_id": "LEASE-1789970764-8112ae62",
+      "operator_or_agent": "Agent-Net-Flow-Inspector",
+      "target_action": "REFRESH_SOCKET_BUFFER_PB-NET-01",
+      "issued_at": "2026-09-21T06:06:04.719180+00:00",
+      "expires_at": "2026-09-21T06:21:04.719180+00:00",
+      "ttl_seconds": 900,
+      "pqc_hybrid_signature": "PQC-HYBRID[Dilithium5+SHA384]:d72cdb1e24a6f068281910850c8933d8abfcbf3d2c2ebac013ea70682a6713dafec39505b44c08e48c65cc24edb63c2e",
+      "is_valid_and_unexpired": true
+    },
+    {
+      "token_id": "LEASE-1789970764-e10d5ee7",
+      "operator_or_agent": "Operator-Admin-Root",
+      "target_action": "MANUAL_APPROVAL_OVERRIDE_PB-REP-01",
+      "issued_at": "2026-09-21T06:06:04.719220+00:00",
+      "expires_at": "2026-09-21T06:21:04.719220+00:00",
+      "ttl_seconds": 900,
+      "pqc_hybrid_signature": "PQC-HYBRID[Dilithium5+SHA384]:cbd23c364f9be17e05a93bce047c8186488c27b66cf4c374a5f840eed761e6af057cef381886224ade12b42b3bdfb8a4",
+      "is_valid_and_unexpired": true
+    },
+    {
+      "token_id": "LEASE-1789970764-2211e14b",
+      "operator_or_agent": "Agent-Governance-Safety-Officer",
+      "target_action": "VERIFY_AUDIT_LEDGER_CHAIN",
+      "issued_at": "2026-09-21T06:06:04.719252+00:00",
+      "expires_at": "2026-09-21T06:21:04.719252+00:00",
+      "ttl_seconds": 900,
+      "pqc_hybrid_signature": "PQC-HYBRID[Dilithium5+SHA384]:6c1f6ff057e4c8367aef71dddd6671ab601430f78458def5bb4f36430226c3964fe745ab5d406b9da5872eb8728ba5ea",
+      "is_valid_and_unexpired": true
+    }
+  ],
+  "enclave_attestation": {
+    "enclave_id": "enclave-aiops-runtime-01",
+    "measurement_pcr0_hash": "pcr0:ec54e73b327e05266d2929cdb1e4963861a981c7626a9a9235066cbe8b9b61708847914b0401ae458a48cf42a8e164ba",
+    "memory_encryption_standard": "AES-XTS-256 (Secure Isolated Memory Enclave)",
+    "attestation_nonce": "229eb577925de4a0d737fe64f25d0ab8a533eff249ab254558687b54bc724c8d",
+    "attestation_signature": "HW-ROOT-SIG:1077f49a4cbe6874961c7425a72d46162458d6b31661872cb23aa8eab99e82ef5b88dd6748b373700222f7c4866ff2f7",
+    "hardware_root_of_trust_verified": true,
+    "enclave_status": "SECURE_ATTESTED"
+  },
+  "signature_verification_latency_ms": 0.055,
+  "anti_replay_defense_effective": true,
+  "defense_grade_security_certified": true
+}

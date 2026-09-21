@@ -1,0 +1,55 @@
+================================================================================
+INCIDENT KNOWLEDGE RECORD: INC-000285
+AI-Powered IT Incident Detection & Autonomous Resolution System
+================================================================================
+
+1. INCIDENT METADATA
+--------------------------------------------------------------------------------
+Knowledge ID            : INC-000285
+Source Candidate ID     : INC-0285
+Detection Timestamp     : 2008-11-11 05:03:34
+Target Block ID         : blk_-4411589101766563890
+Affected Component      : dfs.DataNode$DataXceiver
+Target IP Address       : 10.250.14.38
+Primary Event Template  : E12
+
+2. CLASSIFICATION & ANOMALY SIGNALS (DERIVED)
+--------------------------------------------------------------------------------
+Predicted Incident Type : Replication_Transfer_Failure
+Classification Score    : 0.4500 (Low Confidence / Uncertain)
+Anomaly Severity Score  : 0.0540
+Inter-Arrival Latency   : 21.00 seconds
+Trailing 5m Warnings    : 0
+
+3. OBSERVED SYMPTOMS (OBSERVED FACTS)
+--------------------------------------------------------------------------------
+• Elevated Anomaly Score (0.0540 > 0.0128 threshold)
+• Inter-arrival latency spike (21.00s gap)
+• Under-replication recovery activity (Template E12)
+Raw Log Message Sample  : Received block blk_-4411589101766563890 src: /10.250.14.38:37362 dest: /10.250.14.38:50010 of size 67108864
+
+4. ROOT CAUSE ANALYSIS (INFERRED REASONING)
+--------------------------------------------------------------------------------
+Candidate Root Cause    : RC-02: Replication_Target_Unavailable_or_Timeout
+RCA Evidence Score      : 0.8000
+RCA Confidence Level    : High (Confirmed_Root_Cause)
+
+Supporting Evidence:
+  + Triggered recovery replication template (E12) indicating block under-replication
+  + Active block recovery transfer thread initiated by NameNode
+
+Contradicting Evidence:
+  - nan
+
+5. RESOLUTION & PLAYBOOK KNOWLEDGE
+--------------------------------------------------------------------------------
+Resolution Status       : Unavailable (No verified runbook in LogHub HDFS benchmark)
+Recommended Action      : Manual SRE inspection recommended based on root cause hypothesis.
+
+6. PROVENANCE & KNOWLEDGE STATUS
+--------------------------------------------------------------------------------
+Knowledge Status        : hybrid (observed logs + derived ML features + inferred RCA)
+Primary Source          : Phase 8 (Isolation Forest) + Phase 9 (Random Forest) + Phase 10 (RCA)
+Traceability Reference  : LineId 1439 in hdfs_parsed.csv
+Document Reference      : data/knowledge_base/incidents/INC-000285.txt
+================================================================================

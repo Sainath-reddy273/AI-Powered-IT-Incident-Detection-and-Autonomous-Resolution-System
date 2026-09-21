@@ -1,0 +1,54 @@
+================================================================================
+INCIDENT KNOWLEDGE RECORD: INC-000255
+AI-Powered IT Incident Detection & Autonomous Resolution System
+================================================================================
+
+1. INCIDENT METADATA
+--------------------------------------------------------------------------------
+Knowledge ID            : INC-000255
+Source Candidate ID     : INC-0255
+Detection Timestamp     : 2008-11-10 21:06:00
+Target Block ID         : blk_6695517786834913217
+Affected Component      : dfs.FSDataset
+Target IP Address       : nan
+Primary Event Template  : E5
+
+2. CLASSIFICATION & ANOMALY SIGNALS (DERIVED)
+--------------------------------------------------------------------------------
+Predicted Incident Type : Storage_Verification_Issue
+Classification Score    : 0.5492 (Medium Confidence)
+Anomaly Severity Score  : 0.0145
+Inter-Arrival Latency   : 2.00 seconds
+Trailing 5m Warnings    : 0
+
+3. OBSERVED SYMPTOMS (OBSERVED FACTS)
+--------------------------------------------------------------------------------
+• Elevated Anomaly Score (0.0145 > 0.0128 threshold)
+• Storage lifecycle verification activity (Template E5)
+Raw Log Message Sample  : Deleting block blk_6695517786834913217 file /mnt/hadoop/dfs/data/current/subdir15/blk_6695517786834913217
+
+4. ROOT CAUSE ANALYSIS (INFERRED REASONING)
+--------------------------------------------------------------------------------
+Candidate Root Cause    : RC-03: DataNode_Disk_Write_or_Checksum_Failure
+RCA Evidence Score      : 0.6500
+RCA Confidence Level    : Medium (Probable_Root_Cause)
+
+Supporting Evidence:
+  + Storage subsystem (dfs.FSDataset) execution: local disk file deletion / verification
+  + Local disk block file deleted from FSDataset directory
+
+Contradicting Evidence:
+  - nan
+
+5. RESOLUTION & PLAYBOOK KNOWLEDGE
+--------------------------------------------------------------------------------
+Resolution Status       : Unavailable (No verified runbook in LogHub HDFS benchmark)
+Recommended Action      : Manual SRE inspection recommended based on root cause hypothesis.
+
+6. PROVENANCE & KNOWLEDGE STATUS
+--------------------------------------------------------------------------------
+Knowledge Status        : hybrid (observed logs + derived ML features + inferred RCA)
+Primary Source          : Phase 8 (Isolation Forest) + Phase 9 (Random Forest) + Phase 10 (RCA)
+Traceability Reference  : LineId 888 in hdfs_parsed.csv
+Document Reference      : data/knowledge_base/incidents/INC-000255.txt
+================================================================================

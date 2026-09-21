@@ -1,0 +1,7 @@
+Source_ID,Source_Name,Source_Type,Source_Path,Source_Description,Knowledge_Status
+SRC-001,Phase 4 Cleaned Dataset,observed_log,cleaned_hdfs_logs.csv,Raw structured logs cleaned and validated from LogHub HDFS repository,observed
+SRC-002,Phase 5 Parsed Templates,derived_feature,data/processed/hdfs_parsed.csv,Log event templates (E1 to E14) extracted via Drain log parser,derived
+SRC-003,Phase 6 Engineered Feature Matrix,derived_feature,data/processed/hdfs_features.csv,"32 numerical features spanning temporal, rolling warning, and latency dimensions",derived
+SRC-004,Phase 8 Anomaly Detection Engine,anomaly_model,data/predictions/hdfs_anomaly_predictions.csv,Isolation Forest model anomaly scores and candidate anomaly predictions,derived
+SRC-005,Phase 9 Incident Classification Engine,incident_classifier,data/predictions/incident_classification_predictions.csv,Random Forest multi-class incident category predictions and confidence scores,inferred
+SRC-006,Phase 10 Root Cause Analysis Engine,root_cause_analysis,data/predictions/root_cause_analysis.csv,"Evidence-based candidate root causes, evidence scores, and supporting/contradicting audit logs",inferred

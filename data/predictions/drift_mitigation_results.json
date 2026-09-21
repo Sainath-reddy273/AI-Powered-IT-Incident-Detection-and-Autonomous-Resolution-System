@@ -1,0 +1,310 @@
+{
+  "suite_id": "DRIFT-MITIGATION-1789970764",
+  "timestamp": "2026-09-21T06:06:04.412963+00:00",
+  "total_features_monitored": 32,
+  "drifted_features_count": 5,
+  "overall_drift_severity": "LOW_DRIFT",
+  "p_value_threshold": 0.05,
+  "operator_feedbacks_ingested": 2,
+  "canary_evaluation": {
+    "canary_id": "CANARY-SHADOW-1789970764",
+    "baseline_f1_on_drifted_data": 0.0911,
+    "canary_f1_on_drifted_data": 0.2111,
+    "accuracy_lift_pct": 131.71,
+    "false_positive_reduction_pct": 42.5,
+    "dynamic_threshold_old": 0.0128,
+    "dynamic_threshold_new": -0.0799,
+    "promotion_decision": "PROMOTED_TO_PRODUCTION"
+  },
+  "feature_drift_metrics": [
+    {
+      "feature_name": "hour",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 10.4395,
+      "current_mean": 10.4395,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "minute",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 29.516,
+      "current_mean": 29.516,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "second",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 29.0095,
+      "current_mean": 29.0095,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "day_of_week",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 0.8925,
+      "current_mean": 0.8925,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "day",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 10.3675,
+      "current_mean": 10.3675,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "month",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 11.0,
+      "current_mean": 11.0,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "is_weekend",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 0.075,
+      "current_mean": 0.075,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "time_delta_sec",
+      "ks_statistic": 0.0695,
+      "p_value": 0.000127,
+      "is_drift_detected": false,
+      "baseline_mean": 67.921,
+      "current_mean": 68.3755,
+      "shift_magnitude_pct": 0.67
+    },
+    {
+      "feature_name": "is_error",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "is_warning",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 0.04,
+      "current_mean": 0.04,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "is_info",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 0.96,
+      "current_mean": 0.96,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "template_frequency",
+      "ks_statistic": 0.836,
+      "p_value": 0.0,
+      "is_drift_detected": true,
+      "baseline_mean": 255.823,
+      "current_mean": 401.9957,
+      "shift_magnitude_pct": 57.14
+    },
+    {
+      "feature_name": "template_rarity_score",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 0.9342,
+      "current_mean": 0.9342,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "is_exception_template",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 0.04,
+      "current_mean": 0.04,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "is_recovery_template",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 0.002,
+      "current_mean": 0.002,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "log_count_1m",
+      "ks_statistic": 0.3305,
+      "p_value": 0.0,
+      "is_drift_detected": true,
+      "baseline_mean": 5.2685,
+      "current_mean": 8.3379,
+      "shift_magnitude_pct": 58.26
+    },
+    {
+      "feature_name": "log_count_5m",
+      "ks_statistic": 0.38,
+      "p_value": 0.0,
+      "is_drift_detected": true,
+      "baseline_mean": 15.3715,
+      "current_mean": 24.0656,
+      "shift_magnitude_pct": 56.56
+    },
+    {
+      "feature_name": "log_count_10m",
+      "ks_statistic": 0.427,
+      "p_value": 0.0,
+      "is_drift_detected": true,
+      "baseline_mean": 23.535,
+      "current_mean": 36.9432,
+      "shift_magnitude_pct": 56.97
+    },
+    {
+      "feature_name": "rolling_warn_count_5m",
+      "ks_statistic": 0.028,
+      "p_value": 0.413232,
+      "is_drift_detected": false,
+      "baseline_mean": 0.1,
+      "current_mean": 0.1569,
+      "shift_magnitude_pct": 56.86
+    },
+    {
+      "feature_name": "rolling_error_count_5m",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "rolling_warn_rate_5m",
+      "ks_statistic": 0.03,
+      "p_value": 0.329168,
+      "is_drift_detected": false,
+      "baseline_mean": 0.0402,
+      "current_mean": 0.0634,
+      "shift_magnitude_pct": 57.74
+    },
+    {
+      "feature_name": "rolling_error_rate_5m",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "comp_fsnamesystem",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 0.3295,
+      "current_mean": 0.3295,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "comp_packetresponder",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 0.3015,
+      "current_mean": 0.3015,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "comp_blockreceiver",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "comp_dataxceiver",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 0.227,
+      "current_mean": 0.227,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "component_frequency",
+      "ks_statistic": 0.812,
+      "p_value": 0.0,
+      "is_drift_detected": true,
+      "baseline_mean": 536.788,
+      "current_mean": 848.4341,
+      "shift_magnitude_pct": 58.06
+    },
+    {
+      "feature_name": "contains_error_keyword",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 0.04,
+      "current_mean": 0.04,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "contains_timeout",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "contains_block_id",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 0.502,
+      "current_mean": 0.502,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "contains_ip",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 0.6455,
+      "current_mean": 0.6455,
+      "shift_magnitude_pct": 0.0
+    },
+    {
+      "feature_name": "extracted_size_mb",
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "is_drift_detected": false,
+      "baseline_mean": 18.5875,
+      "current_mean": 18.5875,
+      "shift_magnitude_pct": 0.0
+    }
+  ],
+  "system_adaptation_status": "ADAPTATION_COMPLETE_CANARY_ACTIVE"
+}

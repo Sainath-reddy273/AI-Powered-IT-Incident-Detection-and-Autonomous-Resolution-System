@@ -1,0 +1,56 @@
+================================================================================
+INCIDENT KNOWLEDGE RECORD: INC-000169
+AI-Powered IT Incident Detection & Autonomous Resolution System
+================================================================================
+
+1. INCIDENT METADATA
+--------------------------------------------------------------------------------
+Knowledge ID            : INC-000169
+Source Candidate ID     : INC-0169
+Detection Timestamp     : 2008-11-10 08:09:49
+Target Block ID         : blk_3979872751691718643
+Affected Component      : dfs.DataNode$DataXceiver
+Target IP Address       : 10.250.19.227
+Primary Event Template  : E8
+
+2. CLASSIFICATION & ANOMALY SIGNALS (DERIVED)
+--------------------------------------------------------------------------------
+Predicted Incident Type : Replication_Transfer_Failure
+Classification Score    : 0.9891 (High Confidence)
+Anomaly Severity Score  : 0.0144
+Inter-Arrival Latency   : 27.00 seconds
+Trailing 5m Warnings    : 2
+
+3. OBSERVED SYMPTOMS (OBSERVED FACTS)
+--------------------------------------------------------------------------------
+• Elevated Anomaly Score (0.0144 > 0.0128 threshold)
+• Inter-arrival latency spike (27.00s gap)
+• Rolling warning cascade (2 warnings in trailing 5m)
+• Statistical behavioral drift on component dfs.DataNode$DataXceiver
+Raw Log Message Sample  : 10.250.19.227:50010 Served block blk_3979872751691718643 to /10.250.19.227
+
+4. ROOT CAUSE ANALYSIS (INFERRED REASONING)
+--------------------------------------------------------------------------------
+Candidate Root Cause    : RC-05: System_Resource_Starvation_or_GC_Pause
+RCA Evidence Score      : 0.6000
+RCA Confidence Level    : Medium (Probable_Root_Cause)
+
+Supporting Evidence:
+  + Latency gap (27.00s) without explicit daemon error indicates JVM GC pause / CPU stall
+  + Rolling warning cascade (2 warnings in trailing 5m) reflects resource pressure
+
+Contradicting Evidence:
+  - nan
+
+5. RESOLUTION & PLAYBOOK KNOWLEDGE
+--------------------------------------------------------------------------------
+Resolution Status       : Unavailable (No verified runbook in LogHub HDFS benchmark)
+Recommended Action      : Manual SRE inspection recommended based on root cause hypothesis.
+
+6. PROVENANCE & KNOWLEDGE STATUS
+--------------------------------------------------------------------------------
+Knowledge Status        : hybrid (observed logs + derived ML features + inferred RCA)
+Primary Source          : Phase 8 (Isolation Forest) + Phase 9 (Random Forest) + Phase 10 (RCA)
+Traceability Reference  : LineId 327 in hdfs_parsed.csv
+Document Reference      : data/knowledge_base/incidents/INC-000169.txt
+================================================================================

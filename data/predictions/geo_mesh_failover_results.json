@@ -1,0 +1,50 @@
+{
+  "report_id": "DISASTER-RECOVERY-1789970764",
+  "timestamp": "2026-09-21T06:06:04.714017+00:00",
+  "total_clouds_federated": 3,
+  "regions_monitored": [
+    {
+      "region_id": "aws-us-east-1",
+      "cloud_provider": "AWS",
+      "datacenter_location": "US East (N. Virginia)",
+      "active_instances": 32,
+      "health_status": "HOT_STANDBY",
+      "cross_region_rtt_ms": 12.4,
+      "is_traffic_leader": false
+    },
+    {
+      "region_id": "gcp-europe-west3",
+      "cloud_provider": "GCP",
+      "datacenter_location": "Europe West (Frankfurt)",
+      "active_instances": 32,
+      "health_status": "PRIMARY_ACTIVE",
+      "cross_region_rtt_ms": 84.2,
+      "is_traffic_leader": true
+    },
+    {
+      "region_id": "azure-southeastasia",
+      "cloud_provider": "AZURE",
+      "datacenter_location": "Southeast Asia (Singapore)",
+      "active_instances": 24,
+      "health_status": "HOT_STANDBY",
+      "cross_region_rtt_ms": 168.5,
+      "is_traffic_leader": false
+    }
+  ],
+  "simulated_failure_scenario": "Catastrophic Subsea Cable Severing & AWS US-East Power Grid Loss",
+  "failover_event": {
+    "failover_id": "GEO-FAILOVER-1789970764",
+    "failed_region_id": "aws-us-east-1",
+    "target_region_id": "gcp-europe-west3",
+    "trigger_reason": "Total network blackout detected in US East (N. Virginia).",
+    "detection_latency_ms": 450.0,
+    "traffic_switch_latency_sec": 2.85,
+    "data_loss_gap_records": 0,
+    "failover_status": "FAILOVER_SUCCESSFUL_TRAFFIC_REROUTED",
+    "anti_entropy_sync_status": "SYNCHRONIZED"
+  },
+  "rto_seconds": 2.85,
+  "rpo_records_lost": 0,
+  "resilience_rating": "TIER-4 MISSION CRITICAL (RTO < 5s, RPO = 0)",
+  "anti_entropy_reconciliation_time_sec": 1.42
+}

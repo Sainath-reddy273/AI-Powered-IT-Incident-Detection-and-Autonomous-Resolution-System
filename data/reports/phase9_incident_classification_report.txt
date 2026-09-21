@@ -1,0 +1,83 @@
+================================================================================
+PHASE 9: INCIDENT CLASSIFICATION ENGINE REPORT
+AI-Powered IT Incident Detection & Autonomous Resolution System
+================================================================================
+
+1. PHASE 8 INPUT & PREDICTION UNIT
+--------------------------------------------------------------------------------
+Input Predictions Artifact   : data/predictions/hdfs_anomaly_predictions.csv
+Total Log Events Scored      : 2,000 log events
+Phase 8 Predicted Anomalies  : 313 events (15.65% alert volume)
+Prediction Unit Transition   : Log-Level Anomaly Event -> Grouped Incident Candidate
+
+2. INCIDENT GROUPING & DOMAIN CATEGORIZATION
+--------------------------------------------------------------------------------
+Incident Candidates Formed   : 313 Incident Candidates (INC-0001 to INC-0313)
+Categorization Strategy      : Domain failure mode mapping from daemon subsystem signatures,
+                               parsed templates (E1-E14), and rolling warning cascades.
+
+Domain Incident Categories:
+  1. Network_Socket_Exception      : 108 candidates (34.50%) - DataXceiver/PacketResponder socket breaks
+  2. System_Resource_Degradation   :  66 candidates (21.09%) - Transient background latency / GC pauses
+  3. NameNode_Metadata_Anomaly     :  64 candidates (20.45%) - Block allocation and blockMap update delays
+  4. Replication_Transfer_Failure  :  40 candidates (12.78%) - Recovery transfer threads & replicate commands
+  5. Storage_Verification_Issue    :  35 candidates (11.18%) - FSDataset block deletion & DataBlockScanner errors
+
+3. DATASET-DEPENDENT CLASSIFICATION DECISION
+--------------------------------------------------------------------------------
+Dataset Condition            : No pre-existing multi-class ground-truth labels in raw dataset
+Selected Branch              : BRANCH C (Domain-Informed Category Classification)
+Ground-Truth Availability    : Binary benchmark exists; multi-class incident categories are domain-derived.
+Classification Strategy      : Multiclass Supervised Classifier trained on domain failure modes,
+                               evaluated with Macro/Weighted F1 and multi-tier prediction confidence.
+
+4. TIME-AWARE TRAIN / VALIDATION / TEST SPLIT (CHRONOLOGICAL)
+--------------------------------------------------------------------------------
+Strategy                     : Sequential Chronological Partition (70% Train / 15% Val / 15% Test)
+- Training Partition         : 219 incidents (70.0%) | 2008-11-09 20:36:15 to 2008-11-10 13:12:33
+- Validation Partition       :  46 incidents (14.7%) | 2008-11-10 13:18:06 to 2008-11-11 00:27:41
+- Test Partition (Untouched) :  48 incidents (15.3%) | 2008-11-11 00:41:02 to 2008-11-11 09:37:42
+
+5. MODEL CONFIGURATION COMPARISON (Validation Set)
+--------------------------------------------------------------------------------
+                    Model  Val_Accuracy  Val_Macro_F1  Val_Weighted_F1
+      Logistic Regression        0.9348        0.8789           0.9336
+            Decision Tree        0.9783        0.9799           0.9782
+Random Forest (100 Trees)        0.9783        0.9799           0.9782
+Random Forest (200 Trees)        0.9783        0.9799           0.9782
+        Gradient Boosting        0.9783        0.9799           0.9782
+
+6. FINAL CLASSIFIER EVALUATION ON UNTOUCHED TEST SET (48 Incidents)
+--------------------------------------------------------------------------------
+Model Algorithm              : Random Forest Classifier (200 Trees, max_depth=8, balanced weights)
+Test Accuracy                : 0.9792 (97.92%)
+Test Macro F1                : 0.9729
+Test Weighted F1             : 0.9783
+
+Confusion Matrix (Test Set):
+[[20  0  0  0  0]
+ [ 0  6  0  0  0]
+ [ 1  0  4  0  0]
+ [ 0  0  0 14  0]
+ [ 0  0  0  0  3]]
+
+7. PREDICTION CONFIDENCE & UNCERTAINTY ANALYSIS
+--------------------------------------------------------------------------------
+High Confidence (>= 0.75)    : 288 incidents (92.01%)
+Medium Confidence (0.50-0.75): 18 incidents (5.75%)
+Low Confidence (< 0.50)      : 7 incidents (2.24%)
+
+8. PERSISTED ARTIFACTS
+--------------------------------------------------------------------------------
+- Incident Classifier Model  : models/incident_classifier.pkl (613,473 bytes)
+- Incident Scaler Object     : models/incident_scaler.pkl (2,175 bytes)
+- Target Label Encoder       : models/incident_encoder.pkl (618 bytes)
+- Incident Predictions Output: data/predictions/incident_classification_predictions.csv (313 rows)
+- Evaluation Report          : data/reports/phase9_incident_classification_report.txt
+
+9. CONCEPTUAL BOUNDARY & READINESS FOR PHASE 10
+--------------------------------------------------------------------------------
+- Anomaly != Incident: Phase 8 anomalies were refined into structured incident candidates.
+- Incident Type != Root Cause: Incident categories (e.g. 'Network_Socket_Exception') identify the failure class,
+  while Phase 10 (Root Cause Analysis) will pinpoint the exact causal chain and underlying trigger.
+================================================================================

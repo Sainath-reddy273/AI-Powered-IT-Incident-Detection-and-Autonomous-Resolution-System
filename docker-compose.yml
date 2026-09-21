@@ -1,0 +1,71 @@
+services:
+  aiops-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: aiops-api-server
+    command: ["python", "api_server.py"]
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - HOST=0.0.0.0
+      - PYTHONUNBUFFERED=1
+    healthcheck:
+      test: ["CMD", "python", "scripts/healthcheck.py", "--endpoint", "http://localhost:8000/api/v1/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    restart: unless-stopped
+    networks:
+      - aiops-network
+
+  aiops-dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: aiops-mission-control
+    command: ["streamlit", "run", "app.py", "--server.port=8501", "--server.address=0.0.0.0"]
+    ports:
+      - "8501:8501"
+    environment:
+      - STREAMLIT_SERVER_PORT=8501
+      - STREAMLIT_SERVER_HEADLESS=true
+    depends_on:
+      - aiops-api
+    restart: unless-stopped
+    networks:
+      - aiops-network
+
+  aiops-streaming:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: aiops-streaming-worker
+    command: ["python", "src/streaming_pipeline.py"]
+    environment:
+      - PYTHONUNBUFFERED=1
+    depends_on:
+      - aiops-api
+    restart: unless-stopped
+    networks:
+      - aiops-network
+
+  aiops-chaos-probe:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: aiops-chaos-evaluator
+    command: ["python", "src/chaos_pipeline.py"]
+    environment:
+      - PYTHONUNBUFFERED=1
+    depends_on:
+      - aiops-api
+    restart: on-failure
+    networks:
+      - aiops-network
+
+networks:
+  aiops-network:
+    driver: bridge

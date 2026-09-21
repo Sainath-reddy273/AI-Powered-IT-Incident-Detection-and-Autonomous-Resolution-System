@@ -1,0 +1,54 @@
+================================================================================
+INCIDENT KNOWLEDGE RECORD: INC-000210
+AI-Powered IT Incident Detection & Autonomous Resolution System
+================================================================================
+
+1. INCIDENT METADATA
+--------------------------------------------------------------------------------
+Knowledge ID            : INC-000210
+Source Candidate ID     : INC-0210
+Detection Timestamp     : 2008-11-10 12:17:58
+Target Block ID         : blk_1649162819905816843
+Affected Component      : dfs.DataBlockScanner
+Target IP Address       : nan
+Primary Event Template  : E10
+
+2. CLASSIFICATION & ANOMALY SIGNALS (DERIVED)
+--------------------------------------------------------------------------------
+Predicted Incident Type : Storage_Verification_Issue
+Classification Score    : 1.0000 (High Confidence)
+Anomaly Severity Score  : 0.0507
+Inter-Arrival Latency   : 0.00 seconds
+Trailing 5m Warnings    : 0
+
+3. OBSERVED SYMPTOMS (OBSERVED FACTS)
+--------------------------------------------------------------------------------
+• Elevated Anomaly Score (0.0507 > 0.0128 threshold)
+• Storage lifecycle verification activity (Template E10)
+Raw Log Message Sample  : Verification succeeded for blk_1649162819905816843
+
+4. ROOT CAUSE ANALYSIS (INFERRED REASONING)
+--------------------------------------------------------------------------------
+Candidate Root Cause    : RC-03: DataNode_Disk_Write_or_Checksum_Failure
+RCA Evidence Score      : 0.6500
+RCA Confidence Level    : Medium (Probable_Root_Cause)
+
+Supporting Evidence:
+  + Storage subsystem (dfs.DataBlockScanner) execution: local disk file deletion / verification
+  + DataBlockScanner executed block integrity verification
+
+Contradicting Evidence:
+  - nan
+
+5. RESOLUTION & PLAYBOOK KNOWLEDGE
+--------------------------------------------------------------------------------
+Resolution Status       : Unavailable (No verified runbook in LogHub HDFS benchmark)
+Recommended Action      : Manual SRE inspection recommended based on root cause hypothesis.
+
+6. PROVENANCE & KNOWLEDGE STATUS
+--------------------------------------------------------------------------------
+Knowledge Status        : hybrid (observed logs + derived ML features + inferred RCA)
+Primary Source          : Phase 8 (Isolation Forest) + Phase 9 (Random Forest) + Phase 10 (RCA)
+Traceability Reference  : LineId 646 in hdfs_parsed.csv
+Document Reference      : data/knowledge_base/incidents/INC-000210.txt
+================================================================================

@@ -1,0 +1,15 @@
+Template,Frequency,Template_ID
+BLOCK* NameSystem.addStoredBlock: blockMap updated: <*> is added to blk_<*> size <*>,314,E1
+PacketResponder <*> for block blk_<*> terminating,311,E2
+Received block blk_<*> of size <*> from <*>,292,E3
+Receiving block blk_<*> src: <*> dest: <*>,292,E4
+Deleting block blk_<*> file /<*>,263,E5
+BLOCK* NameSystem.delete: blk_<*> is added to invalidSet of <*>,224,E6
+BLOCK* NameSystem.allocateBlock: /<*> blk_<*>,115,E7
+<*> Served block blk_<*> to <*>,80,E8
+<*> :Got exception while serving blk_<*> to <*> :,80,E9
+Verification succeeded for blk_<*>,20,E10
+BLOCK* ask <*> to delete blk_<*>,5,E11
+Received block blk_<*> src: <*> dest: <*> of size <*>,2,E12
+<*> Starting thread to transfer block blk_<*> to <*>,1,E13
+BLOCK* ask <*> to replicate blk_<*> to datanode(s) <*>,1,E14

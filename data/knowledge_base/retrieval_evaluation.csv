@@ -1,0 +1,9 @@
+Query_ID,Query,Expected_Incident_Type,Expected_Root_Cause_Keyword
+Q-01,DataXceiver socket connection reset peer disconnect,Network_Socket_Exception,Network_Socket
+Q-02,PacketResponder thread interrupted I/O terminating,Network_Socket_Exception,Network_Socket
+Q-03,NameNode block allocation addStoredBlock lock contention,NameNode_Metadata_Anomaly,NameNode_BlockMap
+Q-04,Ask to replicate block to datanode recovery transfer thread,Replication_Transfer_Failure,Replication_Target
+Q-05,FSDataset deleting block file and verification check,Storage_Verification_Issue,Disk_Write
+Q-06,JVM Garbage Collection pause inter-arrival latency gap,System_Resource_Degradation,Resource_Starvation
+Q-07,DataBlockScanner verification succeeded integrity test,Storage_Verification_Issue,Disk_Write
+Q-08,Communication exception while serving block blk,Network_Socket_Exception,Network_Socket

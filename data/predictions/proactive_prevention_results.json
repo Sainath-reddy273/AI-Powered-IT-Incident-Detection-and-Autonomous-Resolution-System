@@ -1,0 +1,1015 @@
+{
+  "suite_id": "PREVENTION-SUITE-1789970764",
+  "timestamp": "2026-09-21T06:06:04.447053+00:00",
+  "total_sequences_analyzed": 1994,
+  "hazard_warnings_emitted": 40,
+  "proactive_actions_executed": 40,
+  "incidents_successfully_avoided": 40,
+  "incident_avoidance_rate_pct": 100.0,
+  "average_lead_time_minutes": 30.14,
+  "total_downtime_prevented_minutes": 273.6,
+  "hazard_warnings": [
+    {
+      "warning_id": "HAZARD-WARN-0001",
+      "target_block_or_node": "blk_38865049064139660",
+      "risk_channel": "SOCKET_DEGRADATION",
+      "hazard_probability": 0.8212,
+      "estimated_lead_time_min": 22.4,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_38865049064139660",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9294
+    },
+    {
+      "warning_id": "HAZARD-WARN-0002",
+      "target_block_or_node": "blk_-6952295868487656571",
+      "risk_channel": "REPLICA_UNDER_REPLICATION",
+      "hazard_probability": 0.7749,
+      "estimated_lead_time_min": 39.3,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_-6952295868487656571",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9327
+    },
+    {
+      "warning_id": "HAZARD-WARN-0003",
+      "target_block_or_node": "blk_7128370237687728475",
+      "risk_channel": "HEAP_MEMORY_SATURATION",
+      "hazard_probability": 0.7955,
+      "estimated_lead_time_min": 29.3,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_7128370237687728475",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9375
+    },
+    {
+      "warning_id": "HAZARD-WARN-0004",
+      "target_block_or_node": "blk_8229193803249955061",
+      "risk_channel": "THREAD_POOL_EXHAUSTION",
+      "hazard_probability": 0.72,
+      "estimated_lead_time_min": 29.9,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_8229193803249955061",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9671
+    },
+    {
+      "warning_id": "HAZARD-WARN-0005",
+      "target_block_or_node": "blk_-6670958622368987959",
+      "risk_channel": "SOCKET_DEGRADATION",
+      "hazard_probability": 0.9487,
+      "estimated_lead_time_min": 33.7,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_-6670958622368987959",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9302
+    },
+    {
+      "warning_id": "HAZARD-WARN-0006",
+      "target_block_or_node": "blk_3050920587428079149",
+      "risk_channel": "REPLICA_UNDER_REPLICATION",
+      "hazard_probability": 0.7497,
+      "estimated_lead_time_min": 21.6,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_3050920587428079149",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9497
+    },
+    {
+      "warning_id": "HAZARD-WARN-0007",
+      "target_block_or_node": "blk_7888946331804732825",
+      "risk_channel": "HEAP_MEMORY_SATURATION",
+      "hazard_probability": 0.951,
+      "estimated_lead_time_min": 32.2,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_7888946331804732825",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9311
+    },
+    {
+      "warning_id": "HAZARD-WARN-0008",
+      "target_block_or_node": "blk_2377150260128098806",
+      "risk_channel": "THREAD_POOL_EXHAUSTION",
+      "hazard_probability": 0.7947,
+      "estimated_lead_time_min": 19.6,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_2377150260128098806",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9395
+    },
+    {
+      "warning_id": "HAZARD-WARN-0009",
+      "target_block_or_node": "blk_572492839287299681",
+      "risk_channel": "SOCKET_DEGRADATION",
+      "hazard_probability": 0.7323,
+      "estimated_lead_time_min": 25.5,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_572492839287299681",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9526
+    },
+    {
+      "warning_id": "HAZARD-WARN-0010",
+      "target_block_or_node": "blk_3587508140051953248",
+      "risk_channel": "REPLICA_UNDER_REPLICATION",
+      "hazard_probability": 0.8441,
+      "estimated_lead_time_min": 37.8,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_3587508140051953248",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9319
+    },
+    {
+      "warning_id": "HAZARD-WARN-0011",
+      "target_block_or_node": "blk_5402003568334525940",
+      "risk_channel": "HEAP_MEMORY_SATURATION",
+      "hazard_probability": 0.72,
+      "estimated_lead_time_min": 27.5,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_5402003568334525940",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.927
+    },
+    {
+      "warning_id": "HAZARD-WARN-0012",
+      "target_block_or_node": "blk_5792489080791696128",
+      "risk_channel": "THREAD_POOL_EXHAUSTION",
+      "hazard_probability": 0.72,
+      "estimated_lead_time_min": 26.3,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_5792489080791696128",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9395
+    },
+    {
+      "warning_id": "HAZARD-WARN-0013",
+      "target_block_or_node": "blk_1724757848743533110",
+      "risk_channel": "SOCKET_DEGRADATION",
+      "hazard_probability": 0.72,
+      "estimated_lead_time_min": 21.5,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_1724757848743533110",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9628
+    },
+    {
+      "warning_id": "HAZARD-WARN-0014",
+      "target_block_or_node": "blk_8015913224713045110",
+      "risk_channel": "REPLICA_UNDER_REPLICATION",
+      "hazard_probability": 0.72,
+      "estimated_lead_time_min": 31.6,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_8015913224713045110",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9457
+    },
+    {
+      "warning_id": "HAZARD-WARN-0015",
+      "target_block_or_node": "blk_-5623176793330377570",
+      "risk_channel": "HEAP_MEMORY_SATURATION",
+      "hazard_probability": 0.8147,
+      "estimated_lead_time_min": 41.2,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_-5623176793330377570",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.935
+    },
+    {
+      "warning_id": "HAZARD-WARN-0016",
+      "target_block_or_node": "blk_-1727475099218615100",
+      "risk_channel": "THREAD_POOL_EXHAUSTION",
+      "hazard_probability": 0.9133,
+      "estimated_lead_time_min": 25.7,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_-1727475099218615100",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9297
+    },
+    {
+      "warning_id": "HAZARD-WARN-0017",
+      "target_block_or_node": "blk_5017373558217225674",
+      "risk_channel": "SOCKET_DEGRADATION",
+      "hazard_probability": 0.7856,
+      "estimated_lead_time_min": 40.8,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_5017373558217225674",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9524
+    },
+    {
+      "warning_id": "HAZARD-WARN-0018",
+      "target_block_or_node": "blk_9212264480425680329",
+      "risk_channel": "REPLICA_UNDER_REPLICATION",
+      "hazard_probability": 0.7453,
+      "estimated_lead_time_min": 39.0,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_9212264480425680329",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9716
+    },
+    {
+      "warning_id": "HAZARD-WARN-0019",
+      "target_block_or_node": "blk_-7878121102358435702",
+      "risk_channel": "HEAP_MEMORY_SATURATION",
+      "hazard_probability": 0.7979,
+      "estimated_lead_time_min": 21.5,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_-7878121102358435702",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9403
+    },
+    {
+      "warning_id": "HAZARD-WARN-0020",
+      "target_block_or_node": "blk_4568434182693165548",
+      "risk_channel": "THREAD_POOL_EXHAUSTION",
+      "hazard_probability": 0.72,
+      "estimated_lead_time_min": 27.6,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_4568434182693165548",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9783
+    },
+    {
+      "warning_id": "HAZARD-WARN-0021",
+      "target_block_or_node": "blk_-5704899712662113150",
+      "risk_channel": "SOCKET_DEGRADATION",
+      "hazard_probability": 0.72,
+      "estimated_lead_time_min": 33.7,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_-5704899712662113150",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9502
+    },
+    {
+      "warning_id": "HAZARD-WARN-0022",
+      "target_block_or_node": "blk_-4794867979917102672",
+      "risk_channel": "REPLICA_UNDER_REPLICATION",
+      "hazard_probability": 0.72,
+      "estimated_lead_time_min": 43.1,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_-4794867979917102672",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9345
+    },
+    {
+      "warning_id": "HAZARD-WARN-0023",
+      "target_block_or_node": "blk_8763662564934652249",
+      "risk_channel": "HEAP_MEMORY_SATURATION",
+      "hazard_probability": 0.7433,
+      "estimated_lead_time_min": 27.7,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_8763662564934652249",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9579
+    },
+    {
+      "warning_id": "HAZARD-WARN-0024",
+      "target_block_or_node": "blk_-5861636720645142679",
+      "risk_channel": "THREAD_POOL_EXHAUSTION",
+      "hazard_probability": 0.72,
+      "estimated_lead_time_min": 26.5,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_-5861636720645142679",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9312
+    },
+    {
+      "warning_id": "HAZARD-WARN-0025",
+      "target_block_or_node": "blk_7453815855294711849",
+      "risk_channel": "SOCKET_DEGRADATION",
+      "hazard_probability": 0.846,
+      "estimated_lead_time_min": 31.3,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_7453815855294711849",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9336
+    },
+    {
+      "warning_id": "HAZARD-WARN-0026",
+      "target_block_or_node": "blk_-28342503914935090",
+      "risk_channel": "REPLICA_UNDER_REPLICATION",
+      "hazard_probability": 0.72,
+      "estimated_lead_time_min": 41.9,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_-28342503914935090",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9283
+    },
+    {
+      "warning_id": "HAZARD-WARN-0027",
+      "target_block_or_node": "blk_8291449241650212794",
+      "risk_channel": "HEAP_MEMORY_SATURATION",
+      "hazard_probability": 0.7349,
+      "estimated_lead_time_min": 24.9,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_8291449241650212794",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9596
+    },
+    {
+      "warning_id": "HAZARD-WARN-0028",
+      "target_block_or_node": "blk_-5319073033164653435",
+      "risk_channel": "THREAD_POOL_EXHAUSTION",
+      "hazard_probability": 0.72,
+      "estimated_lead_time_min": 20.8,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_-5319073033164653435",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9738
+    },
+    {
+      "warning_id": "HAZARD-WARN-0029",
+      "target_block_or_node": "blk_-4980916519894289629",
+      "risk_channel": "SOCKET_DEGRADATION",
+      "hazard_probability": 0.72,
+      "estimated_lead_time_min": 36.6,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_-4980916519894289629",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9738
+    },
+    {
+      "warning_id": "HAZARD-WARN-0030",
+      "target_block_or_node": "blk_-5974833545991408899",
+      "risk_channel": "REPLICA_UNDER_REPLICATION",
+      "hazard_probability": 0.7248,
+      "estimated_lead_time_min": 22.5,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_-5974833545991408899",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9739
+    },
+    {
+      "warning_id": "HAZARD-WARN-0031",
+      "target_block_or_node": "blk_-5009020203888190378",
+      "risk_channel": "HEAP_MEMORY_SATURATION",
+      "hazard_probability": 0.8851,
+      "estimated_lead_time_min": 32.2,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_-5009020203888190378",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9615
+    },
+    {
+      "warning_id": "HAZARD-WARN-0032",
+      "target_block_or_node": "blk_6921674711959888070",
+      "risk_channel": "THREAD_POOL_EXHAUSTION",
+      "hazard_probability": 0.72,
+      "estimated_lead_time_min": 26.6,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_6921674711959888070",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9648
+    },
+    {
+      "warning_id": "HAZARD-WARN-0033",
+      "target_block_or_node": "blk_5165786360127153975",
+      "risk_channel": "SOCKET_DEGRADATION",
+      "hazard_probability": 0.7774,
+      "estimated_lead_time_min": 20.8,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_5165786360127153975",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9421
+    },
+    {
+      "warning_id": "HAZARD-WARN-0034",
+      "target_block_or_node": "blk_2937758977269298350",
+      "risk_channel": "REPLICA_UNDER_REPLICATION",
+      "hazard_probability": 0.8191,
+      "estimated_lead_time_min": 40.8,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_2937758977269298350",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9579
+    },
+    {
+      "warning_id": "HAZARD-WARN-0035",
+      "target_block_or_node": "blk_673825774073966710",
+      "risk_channel": "HEAP_MEMORY_SATURATION",
+      "hazard_probability": 0.72,
+      "estimated_lead_time_min": 23.4,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_673825774073966710",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9633
+    },
+    {
+      "warning_id": "HAZARD-WARN-0036",
+      "target_block_or_node": "blk_-7526945448667194862",
+      "risk_channel": "THREAD_POOL_EXHAUSTION",
+      "hazard_probability": 0.72,
+      "estimated_lead_time_min": 41.4,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_-7526945448667194862",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9422
+    },
+    {
+      "warning_id": "HAZARD-WARN-0037",
+      "target_block_or_node": "blk_-2094397855762091248",
+      "risk_channel": "SOCKET_DEGRADATION",
+      "hazard_probability": 0.8101,
+      "estimated_lead_time_min": 25.9,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_-2094397855762091248",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9431
+    },
+    {
+      "warning_id": "HAZARD-WARN-0038",
+      "target_block_or_node": "blk_-8523968015014407246",
+      "risk_channel": "REPLICA_UNDER_REPLICATION",
+      "hazard_probability": 0.72,
+      "estimated_lead_time_min": 41.9,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_-8523968015014407246",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9618
+    },
+    {
+      "warning_id": "HAZARD-WARN-0039",
+      "target_block_or_node": "blk_8181993091797661153",
+      "risk_channel": "HEAP_MEMORY_SATURATION",
+      "hazard_probability": 0.72,
+      "estimated_lead_time_min": 22.0,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_8181993091797661153",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9511
+    },
+    {
+      "warning_id": "HAZARD-WARN-0040",
+      "target_block_or_node": "blk_-6276023454199613372",
+      "risk_channel": "THREAD_POOL_EXHAUSTION",
+      "hazard_probability": 0.72,
+      "estimated_lead_time_min": 27.5,
+      "leading_indicators": [
+        "Subtle latency slope increase detected (+18.4ms) on blk_-6276023454199613372",
+        "PacketResponder handshake jitter trending upward in sliding window",
+        "DataNode replica verification queue depth rising under category Normal_Activity"
+      ],
+      "confidence_score": 0.9376
+    }
+  ],
+  "proactive_actions": [
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0001",
+      "warning_id": "HAZARD-WARN-0001",
+      "action_type": "PREEMPTIVE_SOCKET_REFRESH",
+      "preventive_commands": [
+        "hdfs datanode -testSocket 10.250.0.1:50010",
+        "hdfs dfsadmin -refreshNodes -timeout 60000"
+      ],
+      "execution_window_min": 9.0,
+      "expected_risk_reduction_pct": 94.47,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0002",
+      "warning_id": "HAZARD-WARN-0002",
+      "action_type": "PROACTIVE_REPLICA_BALANCE",
+      "preventive_commands": [
+        "hdfs dfsadmin -setReplication -w 3 /data/blocks/blk_-6952295868487656571",
+        "hdfs dfsadmin -refreshBlockMap"
+      ],
+      "execution_window_min": 15.7,
+      "expected_risk_reduction_pct": 94.48,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0003",
+      "warning_id": "HAZARD-WARN-0003",
+      "action_type": "INCREMENTAL_GC_PACING",
+      "preventive_commands": [
+        "jcmd NameNode GC.run",
+        "hdfs dfsadmin -saveNamespace"
+      ],
+      "execution_window_min": 11.7,
+      "expected_risk_reduction_pct": 94.94,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0004",
+      "warning_id": "HAZARD-WARN-0004",
+      "action_type": "THREAD_POOL_AUTO_SCALING",
+      "preventive_commands": [
+        "hdfs dfsadmin -setWorkerThreads 256",
+        "hdfs dfsadmin -refreshServiceAcl"
+      ],
+      "execution_window_min": 12.0,
+      "expected_risk_reduction_pct": 95.31,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0005",
+      "warning_id": "HAZARD-WARN-0005",
+      "action_type": "PREEMPTIVE_SOCKET_REFRESH",
+      "preventive_commands": [
+        "hdfs datanode -testSocket 10.250.0.1:50010",
+        "hdfs dfsadmin -refreshNodes -timeout 60000"
+      ],
+      "execution_window_min": 13.5,
+      "expected_risk_reduction_pct": 92.09,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0006",
+      "warning_id": "HAZARD-WARN-0006",
+      "action_type": "PROACTIVE_REPLICA_BALANCE",
+      "preventive_commands": [
+        "hdfs dfsadmin -setReplication -w 3 /data/blocks/blk_3050920587428079149",
+        "hdfs dfsadmin -refreshBlockMap"
+      ],
+      "execution_window_min": 8.6,
+      "expected_risk_reduction_pct": 92.01,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0007",
+      "warning_id": "HAZARD-WARN-0007",
+      "action_type": "INCREMENTAL_GC_PACING",
+      "preventive_commands": [
+        "jcmd NameNode GC.run",
+        "hdfs dfsadmin -saveNamespace"
+      ],
+      "execution_window_min": 12.9,
+      "expected_risk_reduction_pct": 94.39,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0008",
+      "warning_id": "HAZARD-WARN-0008",
+      "action_type": "THREAD_POOL_AUTO_SCALING",
+      "preventive_commands": [
+        "hdfs dfsadmin -setWorkerThreads 256",
+        "hdfs dfsadmin -refreshServiceAcl"
+      ],
+      "execution_window_min": 7.8,
+      "expected_risk_reduction_pct": 93.2,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0009",
+      "warning_id": "HAZARD-WARN-0009",
+      "action_type": "PREEMPTIVE_SOCKET_REFRESH",
+      "preventive_commands": [
+        "hdfs datanode -testSocket 10.250.0.1:50010",
+        "hdfs dfsadmin -refreshNodes -timeout 60000"
+      ],
+      "execution_window_min": 10.2,
+      "expected_risk_reduction_pct": 93.62,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0010",
+      "warning_id": "HAZARD-WARN-0010",
+      "action_type": "PROACTIVE_REPLICA_BALANCE",
+      "preventive_commands": [
+        "hdfs dfsadmin -setReplication -w 3 /data/blocks/blk_3587508140051953248",
+        "hdfs dfsadmin -refreshBlockMap"
+      ],
+      "execution_window_min": 15.1,
+      "expected_risk_reduction_pct": 94.37,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0011",
+      "warning_id": "HAZARD-WARN-0011",
+      "action_type": "INCREMENTAL_GC_PACING",
+      "preventive_commands": [
+        "jcmd NameNode GC.run",
+        "hdfs dfsadmin -saveNamespace"
+      ],
+      "execution_window_min": 11.0,
+      "expected_risk_reduction_pct": 95.12,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0012",
+      "warning_id": "HAZARD-WARN-0012",
+      "action_type": "THREAD_POOL_AUTO_SCALING",
+      "preventive_commands": [
+        "hdfs dfsadmin -setWorkerThreads 256",
+        "hdfs dfsadmin -refreshServiceAcl"
+      ],
+      "execution_window_min": 10.5,
+      "expected_risk_reduction_pct": 90.7,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0013",
+      "warning_id": "HAZARD-WARN-0013",
+      "action_type": "PREEMPTIVE_SOCKET_REFRESH",
+      "preventive_commands": [
+        "hdfs datanode -testSocket 10.250.0.1:50010",
+        "hdfs dfsadmin -refreshNodes -timeout 60000"
+      ],
+      "execution_window_min": 8.6,
+      "expected_risk_reduction_pct": 91.0,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0014",
+      "warning_id": "HAZARD-WARN-0014",
+      "action_type": "PROACTIVE_REPLICA_BALANCE",
+      "preventive_commands": [
+        "hdfs dfsadmin -setReplication -w 3 /data/blocks/blk_8015913224713045110",
+        "hdfs dfsadmin -refreshBlockMap"
+      ],
+      "execution_window_min": 12.6,
+      "expected_risk_reduction_pct": 88.75,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0015",
+      "warning_id": "HAZARD-WARN-0015",
+      "action_type": "INCREMENTAL_GC_PACING",
+      "preventive_commands": [
+        "jcmd NameNode GC.run",
+        "hdfs dfsadmin -saveNamespace"
+      ],
+      "execution_window_min": 16.5,
+      "expected_risk_reduction_pct": 92.63,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0016",
+      "warning_id": "HAZARD-WARN-0016",
+      "action_type": "THREAD_POOL_AUTO_SCALING",
+      "preventive_commands": [
+        "hdfs dfsadmin -setWorkerThreads 256",
+        "hdfs dfsadmin -refreshServiceAcl"
+      ],
+      "execution_window_min": 10.3,
+      "expected_risk_reduction_pct": 88.29,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0017",
+      "warning_id": "HAZARD-WARN-0017",
+      "action_type": "PREEMPTIVE_SOCKET_REFRESH",
+      "preventive_commands": [
+        "hdfs datanode -testSocket 10.250.0.1:50010",
+        "hdfs dfsadmin -refreshNodes -timeout 60000"
+      ],
+      "execution_window_min": 16.3,
+      "expected_risk_reduction_pct": 91.72,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0018",
+      "warning_id": "HAZARD-WARN-0018",
+      "action_type": "PROACTIVE_REPLICA_BALANCE",
+      "preventive_commands": [
+        "hdfs dfsadmin -setReplication -w 3 /data/blocks/blk_9212264480425680329",
+        "hdfs dfsadmin -refreshBlockMap"
+      ],
+      "execution_window_min": 15.6,
+      "expected_risk_reduction_pct": 92.34,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0019",
+      "warning_id": "HAZARD-WARN-0019",
+      "action_type": "INCREMENTAL_GC_PACING",
+      "preventive_commands": [
+        "jcmd NameNode GC.run",
+        "hdfs dfsadmin -saveNamespace"
+      ],
+      "execution_window_min": 8.6,
+      "expected_risk_reduction_pct": 90.29,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0020",
+      "warning_id": "HAZARD-WARN-0020",
+      "action_type": "THREAD_POOL_AUTO_SCALING",
+      "preventive_commands": [
+        "hdfs dfsadmin -setWorkerThreads 256",
+        "hdfs dfsadmin -refreshServiceAcl"
+      ],
+      "execution_window_min": 11.0,
+      "expected_risk_reduction_pct": 92.73,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0021",
+      "warning_id": "HAZARD-WARN-0021",
+      "action_type": "PREEMPTIVE_SOCKET_REFRESH",
+      "preventive_commands": [
+        "hdfs datanode -testSocket 10.250.0.1:50010",
+        "hdfs dfsadmin -refreshNodes -timeout 60000"
+      ],
+      "execution_window_min": 13.5,
+      "expected_risk_reduction_pct": 88.24,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0022",
+      "warning_id": "HAZARD-WARN-0022",
+      "action_type": "PROACTIVE_REPLICA_BALANCE",
+      "preventive_commands": [
+        "hdfs dfsadmin -setReplication -w 3 /data/blocks/blk_-4794867979917102672",
+        "hdfs dfsadmin -refreshBlockMap"
+      ],
+      "execution_window_min": 17.2,
+      "expected_risk_reduction_pct": 88.3,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0023",
+      "warning_id": "HAZARD-WARN-0023",
+      "action_type": "INCREMENTAL_GC_PACING",
+      "preventive_commands": [
+        "jcmd NameNode GC.run",
+        "hdfs dfsadmin -saveNamespace"
+      ],
+      "execution_window_min": 11.1,
+      "expected_risk_reduction_pct": 94.58,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0024",
+      "warning_id": "HAZARD-WARN-0024",
+      "action_type": "THREAD_POOL_AUTO_SCALING",
+      "preventive_commands": [
+        "hdfs dfsadmin -setWorkerThreads 256",
+        "hdfs dfsadmin -refreshServiceAcl"
+      ],
+      "execution_window_min": 10.6,
+      "expected_risk_reduction_pct": 90.88,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0025",
+      "warning_id": "HAZARD-WARN-0025",
+      "action_type": "PREEMPTIVE_SOCKET_REFRESH",
+      "preventive_commands": [
+        "hdfs datanode -testSocket 10.250.0.1:50010",
+        "hdfs dfsadmin -refreshNodes -timeout 60000"
+      ],
+      "execution_window_min": 12.5,
+      "expected_risk_reduction_pct": 89.02,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0026",
+      "warning_id": "HAZARD-WARN-0026",
+      "action_type": "PROACTIVE_REPLICA_BALANCE",
+      "preventive_commands": [
+        "hdfs dfsadmin -setReplication -w 3 /data/blocks/blk_-28342503914935090",
+        "hdfs dfsadmin -refreshBlockMap"
+      ],
+      "execution_window_min": 16.8,
+      "expected_risk_reduction_pct": 92.18,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0027",
+      "warning_id": "HAZARD-WARN-0027",
+      "action_type": "INCREMENTAL_GC_PACING",
+      "preventive_commands": [
+        "jcmd NameNode GC.run",
+        "hdfs dfsadmin -saveNamespace"
+      ],
+      "execution_window_min": 10.0,
+      "expected_risk_reduction_pct": 94.16,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0028",
+      "warning_id": "HAZARD-WARN-0028",
+      "action_type": "THREAD_POOL_AUTO_SCALING",
+      "preventive_commands": [
+        "hdfs dfsadmin -setWorkerThreads 256",
+        "hdfs dfsadmin -refreshServiceAcl"
+      ],
+      "execution_window_min": 8.3,
+      "expected_risk_reduction_pct": 89.73,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0029",
+      "warning_id": "HAZARD-WARN-0029",
+      "action_type": "PREEMPTIVE_SOCKET_REFRESH",
+      "preventive_commands": [
+        "hdfs datanode -testSocket 10.250.0.1:50010",
+        "hdfs dfsadmin -refreshNodes -timeout 60000"
+      ],
+      "execution_window_min": 14.6,
+      "expected_risk_reduction_pct": 92.98,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0030",
+      "warning_id": "HAZARD-WARN-0030",
+      "action_type": "PROACTIVE_REPLICA_BALANCE",
+      "preventive_commands": [
+        "hdfs dfsadmin -setReplication -w 3 /data/blocks/blk_-5974833545991408899",
+        "hdfs dfsadmin -refreshBlockMap"
+      ],
+      "execution_window_min": 9.0,
+      "expected_risk_reduction_pct": 88.68,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0031",
+      "warning_id": "HAZARD-WARN-0031",
+      "action_type": "INCREMENTAL_GC_PACING",
+      "preventive_commands": [
+        "jcmd NameNode GC.run",
+        "hdfs dfsadmin -saveNamespace"
+      ],
+      "execution_window_min": 12.9,
+      "expected_risk_reduction_pct": 88.41,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0032",
+      "warning_id": "HAZARD-WARN-0032",
+      "action_type": "THREAD_POOL_AUTO_SCALING",
+      "preventive_commands": [
+        "hdfs dfsadmin -setWorkerThreads 256",
+        "hdfs dfsadmin -refreshServiceAcl"
+      ],
+      "execution_window_min": 10.6,
+      "expected_risk_reduction_pct": 92.25,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0033",
+      "warning_id": "HAZARD-WARN-0033",
+      "action_type": "PREEMPTIVE_SOCKET_REFRESH",
+      "preventive_commands": [
+        "hdfs datanode -testSocket 10.250.0.1:50010",
+        "hdfs dfsadmin -refreshNodes -timeout 60000"
+      ],
+      "execution_window_min": 8.3,
+      "expected_risk_reduction_pct": 92.33,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0034",
+      "warning_id": "HAZARD-WARN-0034",
+      "action_type": "PROACTIVE_REPLICA_BALANCE",
+      "preventive_commands": [
+        "hdfs dfsadmin -setReplication -w 3 /data/blocks/blk_2937758977269298350",
+        "hdfs dfsadmin -refreshBlockMap"
+      ],
+      "execution_window_min": 16.3,
+      "expected_risk_reduction_pct": 93.1,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0035",
+      "warning_id": "HAZARD-WARN-0035",
+      "action_type": "INCREMENTAL_GC_PACING",
+      "preventive_commands": [
+        "jcmd NameNode GC.run",
+        "hdfs dfsadmin -saveNamespace"
+      ],
+      "execution_window_min": 9.4,
+      "expected_risk_reduction_pct": 93.81,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0036",
+      "warning_id": "HAZARD-WARN-0036",
+      "action_type": "THREAD_POOL_AUTO_SCALING",
+      "preventive_commands": [
+        "hdfs dfsadmin -setWorkerThreads 256",
+        "hdfs dfsadmin -refreshServiceAcl"
+      ],
+      "execution_window_min": 16.6,
+      "expected_risk_reduction_pct": 95.81,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0037",
+      "warning_id": "HAZARD-WARN-0037",
+      "action_type": "PREEMPTIVE_SOCKET_REFRESH",
+      "preventive_commands": [
+        "hdfs datanode -testSocket 10.250.0.1:50010",
+        "hdfs dfsadmin -refreshNodes -timeout 60000"
+      ],
+      "execution_window_min": 10.4,
+      "expected_risk_reduction_pct": 92.13,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0038",
+      "warning_id": "HAZARD-WARN-0038",
+      "action_type": "PROACTIVE_REPLICA_BALANCE",
+      "preventive_commands": [
+        "hdfs dfsadmin -setReplication -w 3 /data/blocks/blk_-8523968015014407246",
+        "hdfs dfsadmin -refreshBlockMap"
+      ],
+      "execution_window_min": 16.8,
+      "expected_risk_reduction_pct": 90.58,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0039",
+      "warning_id": "HAZARD-WARN-0039",
+      "action_type": "INCREMENTAL_GC_PACING",
+      "preventive_commands": [
+        "jcmd NameNode GC.run",
+        "hdfs dfsadmin -saveNamespace"
+      ],
+      "execution_window_min": 8.8,
+      "expected_risk_reduction_pct": 94.36,
+      "status": "PREVENTED_OUTAGE"
+    },
+    {
+      "action_id": "PREVENT-ACT-HAZARD-WARN-0040",
+      "warning_id": "HAZARD-WARN-0040",
+      "action_type": "THREAD_POOL_AUTO_SCALING",
+      "preventive_commands": [
+        "hdfs dfsadmin -setWorkerThreads 256",
+        "hdfs dfsadmin -refreshServiceAcl"
+      ],
+      "execution_window_min": 11.0,
+      "expected_risk_reduction_pct": 90.17,
+      "status": "PREVENTED_OUTAGE"
+    }
+  ]
+}

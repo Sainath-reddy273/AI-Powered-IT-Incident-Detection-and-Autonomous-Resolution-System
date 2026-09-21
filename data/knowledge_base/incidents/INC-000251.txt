@@ -1,0 +1,55 @@
+================================================================================
+INCIDENT KNOWLEDGE RECORD: INC-000251
+AI-Powered IT Incident Detection & Autonomous Resolution System
+================================================================================
+
+1. INCIDENT METADATA
+--------------------------------------------------------------------------------
+Knowledge ID            : INC-000251
+Source Candidate ID     : INC-0251
+Detection Timestamp     : 2008-11-10 21:01:12
+Target Block ID         : blk_-531469051872229488
+Affected Component      : dfs.FSNamesystem
+Target IP Address       : 10.251.71.146
+Primary Event Template  : E6
+
+2. CLASSIFICATION & ANOMALY SIGNALS (DERIVED)
+--------------------------------------------------------------------------------
+Predicted Incident Type : NameNode_Metadata_Anomaly
+Classification Score    : 0.7122 (Medium Confidence)
+Anomaly Severity Score  : 0.0315
+Inter-Arrival Latency   : 3481.00 seconds
+Trailing 5m Warnings    : 0
+
+3. OBSERVED SYMPTOMS (OBSERVED FACTS)
+--------------------------------------------------------------------------------
+• Elevated Anomaly Score (0.0315 > 0.0128 threshold)
+• Inter-arrival latency spike (3481.00s gap)
+• NameNode metadata transaction delay (Template E6)
+Raw Log Message Sample  : BLOCK* NameSystem.delete: blk_-531469051872229488 is added to invalidSet of 10.251.71.146:50010
+
+4. ROOT CAUSE ANALYSIS (INFERRED REASONING)
+--------------------------------------------------------------------------------
+Candidate Root Cause    : RC-04: NameNode_BlockMap_Lock_Contention
+RCA Evidence Score      : 0.7000
+RCA Confidence Level    : Medium (Probable_Root_Cause)
+
+Supporting Evidence:
+  + NameNode central metadata daemon (dfs.FSNamesystem) executed block allocation/mapping update
+  + Elevated inter-arrival transaction latency (3481.00s) indicates NameNode lock delay
+
+Contradicting Evidence:
+  - nan
+
+5. RESOLUTION & PLAYBOOK KNOWLEDGE
+--------------------------------------------------------------------------------
+Resolution Status       : Unavailable (No verified runbook in LogHub HDFS benchmark)
+Recommended Action      : Manual SRE inspection recommended based on root cause hypothesis.
+
+6. PROVENANCE & KNOWLEDGE STATUS
+--------------------------------------------------------------------------------
+Knowledge Status        : hybrid (observed logs + derived ML features + inferred RCA)
+Primary Source          : Phase 8 (Isolation Forest) + Phase 9 (Random Forest) + Phase 10 (RCA)
+Traceability Reference  : LineId 807 in hdfs_parsed.csv
+Document Reference      : data/knowledge_base/incidents/INC-000251.txt
+================================================================================
